@@ -11,6 +11,7 @@ mod export;
 mod input;
 mod jobs;
 mod public_web;
+mod robots;
 #[cfg(test)]
 mod tests;
 mod ui;
